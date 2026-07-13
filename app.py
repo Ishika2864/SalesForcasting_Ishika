@@ -15,7 +15,7 @@ st.set_page_config(
 @st.cache_data
 def load_data():
 
-    df = pd.read_csv("train.csv.zip", compression="zip")
+    df = pd.read_csv("train.csv")
 
     # Parse dates (DD/MM/YYYY)
     df["Order Date"] = pd.to_datetime(
